@@ -1,4 +1,7 @@
 # PHAT_TRIEN_UD_MA_NGUON_MO
+# hỌ TÊN: VŨ ĐỨC TÚ 
+# LỚP K58.KTP
+# MSV: K225480106068
 # 1. tạo project
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dcc74e1b-b53e-4bd4-8ea4-d315fb8ca77b" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8c769ec5-b81c-4c49-aac9-3b4c99a0b3cb" />
@@ -15,4 +18,8 @@
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c589949c-e8e9-4154-9d7f-db9c94a31523" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/780b7f1c-9c5e-43fb-a115-7a830c83337c" />
+# Thiết lập menu 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/add736c6-ffe4-4ccc-8835-2e41d43a567d" />
+# kết quả 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/baec7332-1385-4088-a4d0-f9034e501ec9" />
 
