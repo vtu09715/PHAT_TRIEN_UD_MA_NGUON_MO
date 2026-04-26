@@ -22,4 +22,6 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/add736c6-ffe4-4ccc-8835-2e41d43a567d" />
 # kết quả 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/baec7332-1385-4088-a4d0-f9034e501ec9" />
+# reset mariadb và chạy lại 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6bfe3c5a-6123-419b-b285-b5ba471000eb" />
 
