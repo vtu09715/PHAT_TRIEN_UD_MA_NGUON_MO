@@ -21,7 +21,16 @@
 # Thiết lập menu 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/add736c6-ffe4-4ccc-8835-2e41d43a567d" />
 # kết quả 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/baec7332-1385-4088-a4d0-f9034e501ec9" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cf4bd541-3c5e-45a1-bf35-4f1ac4280796" />
+
 # reset mariadb và chạy lại 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6bfe3c5a-6123-419b-b285-b5ba471000eb" />
+# xem user đăng nhập 
+<img width="1920" height="649" alt="image" src="https://github.com/user-attachments/assets/b4802f98-16fd-4df9-9727-60ec0a2e4425" />
+# xem bài viết 
+<img width="1920" height="555" alt="image" src="https://github.com/user-attachments/assets/6b43011c-d4cf-4075-b341-5c1ca8ff145e" />
+# kiểm tra lại database xem ok chưa 
+<img width="1920" height="354" alt="image" src="https://github.com/user-attachments/assets/62b4ede6-c725-4d72-9598-0fc61621f933" />
+# check lại dooker và sửa bài viết 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ebd99194-8be8-4d5b-b0ac-727fe5dc032d" />
 
