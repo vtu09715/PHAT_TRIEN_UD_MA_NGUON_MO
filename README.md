@@ -1,1 +1,18 @@
 # PHAT_TRIEN_UD_MA_NGUON_MO
+# 1. tạo project
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dcc74e1b-b53e-4bd4-8ea4-d315fb8ca77b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8c769ec5-b81c-4c49-aac9-3b4c99a0b3cb" />
+
+# cài lại dookercompose 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7dcb4085-aaf8-4056-9620-ed33548326ac" />
+# truy cập web 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7f3bbb0d-b3a0-400b-9879-9bd6655b6599" />
+# cài đặt wordperess
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/37bd1081-2411-4152-8168-1fa2169c5dcb" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/832170ff-79a5-4923-a11f-b1bb6e017c57" />
+
+# Tạo trang 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c589949c-e8e9-4154-9d7f-db9c94a31523" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/780b7f1c-9c5e-43fb-a115-7a830c83337c" />
+
